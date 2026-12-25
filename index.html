@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>The portal from graphic to motion design</title>
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;900&display=swap">
+<style>
+:root{color-scheme:dark;--bg:#000;--ink:#fff;--soft:#fff;--line:#000}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.5 Arial,sans-serif;overflow-x:clip}
+.w{max-width:1080px;margin:auto;padding:0 20px}
+h1,h2,h3,p,ol{margin:0}
+h1,h2,h3{font-weight:850;font-stretch:112%;line-height:1.05;letter-spacing:-.02em;text-wrap:balance}
+h2{font-size:clamp(32px,6vw,52px);margin-bottom:28px}
+h3{font-size:24px}
+section{padding:64px 0}
+a{color:inherit}
+a:focus-visible{outline:3px solid currentColor;outline-offset:3px}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style><style>
+body{font-family:Inter,Arial,sans-serif}
+h1,h2,h3,.in b,footer a,.pr text{font-family:Inter,Arial,sans-serif!important;font-weight:900!important;font-stretch:100%!important;letter-spacing:-.06em!important}
+</style></head><body>
+
+<style>
+header{padding:36px 0 48px}
+header .w{display:grid;gap:20px;align-items:center}
+h1{font-size:clamp(38px,10vw,64px)}
+header p{color:var(--soft);margin-top:16px;max-width:34em}
+.hero{width:100%;display:block}
+.fly{animation:fly 3.6s cubic-bezier(.65,0,.35,1) infinite}
+.l{transform:translate(80px,110px)}.r{transform:translate(280px,110px)}
+@keyframes fly{0%,8%{transform:translate(-50px,110px)}92%,100%{transform:translate(410px,110px)}}
+@media(min-width:800px){header .w{grid-template-columns:1fr 1fr}header{padding:72px 0}}
+</style>
+<header><div class="w">
+<div><h1>The portal from graphic design to motion design</h1>
+<p>Some practices and accounts for inspo.</p></div>
+<svg class="hero" viewBox="0 0 360 220" role="img" aria-label="An outlined square enters a portal and comes out as a solid keyframe diamond">
+<defs><clipPath id="a"><rect width="180" height="220"/></clipPath><clipPath id="b"><rect x="180" width="180" height="220"/></clipPath></defs>
+<path d="M0 110H360" stroke="#fff" stroke-width="2" stroke-dasharray="2 8"/>
+<ellipse cx="180" cy="110" rx="30" ry="98" fill="#000" stroke="#fff" stroke-width="5"/>
+<g clip-path="url(#a)"><g class="fly l"><rect x="-32" y="-32" width="64" height="64" fill="#000" stroke="#fff" stroke-width="5"/></g></g>
+<g clip-path="url(#b)"><g class="fly r"><rect x="-32" y="-32" width="64" height="64" fill="#fff" transform="rotate(45)"/></g></g>
+</svg>
+</div></header>
+
+<style>
+.ps{background:#fff;color:#000}
+.pr{display:grid;gap:22px;padding:32px 0;border-top:3px solid #000}
+.pr p{margin-top:12px;max-width:36em}
+.pr h3{font-size:clamp(26px,4vw,34px)}
+.pr svg{width:100%;background:#000;display:block}
+.pr text{font:700 14px Arial,sans-serif;fill:#fff}
+.bob{animation:bob 1.4s cubic-bezier(.6,0,.4,1) infinite alternate}
+@keyframes bob{to{transform:translateX(84px)}}
+.f{animation:pop 4s step-end infinite both}
+@keyframes pop{0%{opacity:0}10%{opacity:1}90%{opacity:0}}
+.step{animation:st 3.5s step-end infinite}
+@keyframes st{0%{transform:translateX(0)}14%{transform:translateX(44px)}28%{transform:translateX(88px)}42%{transform:translateX(132px)}57%{transform:translateX(176px)}71%{transform:translateX(220px)}85%{transform:translateX(264px)}}
+@media(min-width:800px){.pr{grid-template-columns:1fr 1fr;align-items:center;gap:56px;padding:44px 0}}
+</style>
+<section class="ps"><div class="w"><h2>Some practices</h2>
+<div class="pr"><div><h3>1. Learning by copying</h3><p>Pick some animated videos and recreate them exactly as they are. Don’t worry about being a copycat. Once you understand how it’s done, you can adjust it and make it your own style.</p></div>
+<svg viewBox="0 0 360 170" role="img" aria-label="An original animation and a copy moving in sync"><path d="M180 0V170" stroke="#fff" stroke-width="2"/><text x="16" y="28">Original</text><text x="196" y="28">Yours</text><circle class="bob" cx="48" cy="95" r="22" fill="#fff"/><circle class="bob" cx="228" cy="95" r="22" stroke="#fff" stroke-width="4"/></svg></div>
+<div class="pr"><div><h3>2. Reverse storyboards</h3><p>Pick videos with transitions and flow you like, then screenshot their frames to rebuild what could have been the storyboard. Study it to see what the director saw and how they thought through the transitions. It will improve your design thinking.</p></div>
+<svg viewBox="0 0 360 170" role="img" aria-label="A video broken into four storyboard frames" id="sb"></svg></div>
+<div class="pr"><div><h3>3. Frame by frame replay</h3><p>Most motion is a lot of complex animations put together. This helps you break down each one: download the video and move through it frame by frame until you understand what you’re seeing.</p></div>
+<svg viewBox="0 0 360 170" role="img" aria-label="A playhead stepping over a timeline one frame at a time"><g id="tk"></g><g class="step"><path d="M48 30V140" stroke="#fff" stroke-width="3"/><path d="M38 22h20v10l-10 10-10-10z" fill="#fff"/></g></svg></div>
+</div></section>
+
+<style>
+.in{background:#000;color:#fff}
+.in a{display:flex;justify-content:space-between;align-items:center;gap:16px;padding:18px 0;min-height:76px;border-top:2px solid #fff;text-decoration:none}
+.in b{display:block;font-weight:850;font-stretch:112%;font-size:clamp(21px,5.6vw,34px);line-height:1.1;letter-spacing:-.02em;overflow-wrap:anywhere}
+.in svg{width:28px;flex:none;transition:transform .25s}
+.in a:hover svg{transform:translate(4px,-4px)}
+footer{padding:64px 0 80px;background:#fff;color:#000}
+footer a{display:inline-block;background:#000;color:#fff;font-weight:800;font-size:20px;padding:14px 22px;text-decoration:none}
+</style>
+<section class="in"><div class="w"><h2>Accounts for inspo</h2><div id="ac"></div></div></section>
+<footer><div class="w"><h2>Thank you</h2><a href="https://www.instagram.com/hummusawy/" target="_blank" rel="noopener">@hummusawy</a></div></footer>
+
+<script>{
+const $=i=>document.getElementById(i);
+$('ac').innerHTML=[['brands.in.motion','Branding Motion'],['studiodumbar','Projects Motion'],['matvoyce','Typo Animation'],['colosseum.company','Matches visuals'],['antonin.work','Broadcast channel']].map(([h,d])=>`<a href="https://www.instagram.com/${h}/" target="_blank" rel="noopener"><span><b>@${h}</b>${d}</span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" aria-hidden="true"><path d="M5 19 19 5M8 5h11v11"/></svg></a>`).join('');
+$('sb').innerHTML=[0,1,2,3].map(i=>`<g class="f" style="animation-delay:${i*.35}s"><rect x="${14+i*85}" y="50" width="76" height="66" fill="#000" stroke="#fff" stroke-width="2"/><rect x="${-9}" y="-9" width="18" height="18" fill="#fff" transform="translate(${30+i*85+i*9} ${100-i*6}) rotate(${i*15}) scale(${1+i*.25})"/><text x="${14+i*85}" y="138">${i+1}</text></g>`).join('');
+$('tk').innerHTML=[0,1,2,3,4,5,6].map(i=>`<path d="M${48+i*44} 126v14" stroke="#fff" stroke-width="2"/><circle cx="${48+264*(1-(1-i/6)**2)}" cy="85" r="13" fill="${i==6?'#fff':'#000'}" stroke="#fff" stroke-width="2"/>`).join('');
+}</script>
+</body></html>
